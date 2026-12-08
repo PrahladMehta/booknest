@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+npm-debug.log*
+
+# Reference photos of the brief, not part of the app
+images/

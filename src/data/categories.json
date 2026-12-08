@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fiction",
+    "name": "Fiction",
+    "icon": "bookOpen",
+    "color": "#10b981",
+    "description": "Novels and stories that pull you into another world."
+  },
+  {
+    "id": "self-help",
+    "name": "Self-Help",
+    "icon": "lightbulb",
+    "color": "#ef4444",
+    "description": "Habits, mindset and practical ideas for everyday life."
+  },
+  {
+    "id": "business",
+    "name": "Business",
+    "icon": "briefcase",
+    "color": "#f59e0b",
+    "description": "Money, startups, strategy and leadership."
+  },
+  {
+    "id": "technology",
+    "name": "Technology",
+    "icon": "cpu",
+    "color": "#0ea5e9",
+    "description": "Programming, software design and systems."
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "icon": "landmark",
+    "color": "#8b5cf6",
+    "description": "How we got here, from ancient empires to modern times."
+  },
+  {
+    "id": "health-fitness",
+    "name": "Health & Fitness",
+    "icon": "activity",
+    "color": "#ec4899",
+    "description": "Sleep, longevity, training and wellbeing."
+  }
+]
